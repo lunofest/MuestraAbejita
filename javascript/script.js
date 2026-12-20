@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // ---------------------- temporizador -------------------------
 function updateTimer() {
-  const targetDate = new Date("december 9, 2025 17:30:00").getTime();
+  const targetDate = new Date("december 9, 2027 17:30:00").getTime();
   const currentDate = new Date().getTime();
   const timeRemaining = targetDate - currentDate;
 
@@ -378,7 +378,7 @@ document.addEventListener('DOMContentLoaded', function() {
 document.addEventListener('DOMContentLoaded', function() {
   // Definir los números de teléfono
   const recipientNumber1 = '543816591298'; // Número para el primer botón
-  const recipientNumber2 = '543814663266'; // Número para el segundo botón
+  const recipientNumber2 = '543816591298'; // Número para el segundo botón
 
   // Función para enviar mensaje por WhatsApp
   function sendMessage(phoneNumber) {
